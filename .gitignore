@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+*.docx
+*.pdf
+/assets/
+/saved_parameter/
+/runs/
+/cifar_png_result.png
+/cifar_png/*

@@ -1,0 +1,14 @@
+{
+  "conv_channel_list": [
+    32,
+    64,
+    128
+  ],
+  "input_shape": [
+    3,
+    32,
+    32
+  ],
+  "kernel_size": 3,
+  "pool_size": 2
+}

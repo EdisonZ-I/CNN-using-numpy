@@ -1,0 +1,169 @@
+train (45000, 3, 32, 32) val (5000, 3, 32, 32) test (10000, 3, 32, 32)
+new net [32, 64, 128] [128]
+epoch 1 / 15  learning rate 0.05
+{'epoch': 0, 'train_loss': 5.876442646800789, 'train_accuracy': 0.1044, 'val_loss': 5.8407628991572915, 'val_acc': 0.1048}
+  epoch 1  batch 100/704  batch loss 2.0509  batch acc 0.297  60s used, ~363s left in this epoch
+  epoch 1  batch 200/704  batch loss 1.6905  batch acc 0.297  107s used, ~271s left in this epoch
+  epoch 1  batch 300/704  batch loss 1.6074  batch acc 0.484  155s used, ~208s left in this epoch
+  epoch 1  batch 400/704  batch loss 1.4733  batch acc 0.406  210s used, ~160s left in this epoch
+  epoch 1  batch 500/704  batch loss 1.7645  batch acc 0.359  271s used, ~110s left in this epoch
+  epoch 1  batch 600/704  batch loss 1.4163  batch acc 0.531  331s used, ~57s left in this epoch
+  epoch 1  batch 700/704  batch loss 1.3273  batch acc 0.578  391s used, ~2s left in this epoch
+  epoch 1  batch 704/704  batch loss 1.8986  batch acc 0.375  393s used, ~0s left in this epoch
+{'epoch': 1, 'train_loss': 1.4961076526366706, 'train_accuracy': 0.4536, 'val_loss': 1.5251301943139328, 'val_acc': 0.4476}
+saved. total time 7.7 min
+epoch 2 / 15  learning rate 0.05
+  epoch 2  batch 100/704  batch loss 1.2779  batch acc 0.562  61s used, ~370s left in this epoch
+  epoch 2  batch 200/704  batch loss 1.0960  batch acc 0.609  121s used, ~305s left in this epoch
+  epoch 2  batch 300/704  batch loss 1.1418  batch acc 0.562  181s used, ~244s left in this epoch
+  epoch 2  batch 400/704  batch loss 1.4163  batch acc 0.547  242s used, ~184s left in this epoch
+  epoch 2  batch 500/704  batch loss 1.4010  batch acc 0.500  302s used, ~123s left in this epoch
+  epoch 2  batch 600/704  batch loss 1.2898  batch acc 0.547  363s used, ~63s left in this epoch
+  epoch 2  batch 700/704  batch loss 1.3087  batch acc 0.531  426s used, ~2s left in this epoch
+  epoch 2  batch 704/704  batch loss 1.0587  batch acc 0.750  428s used, ~0s left in this epoch
+{'epoch': 2, 'train_loss': 1.3662132316076407, 'train_accuracy': 0.512, 'val_loss': 1.4096129782358577, 'val_acc': 0.5008}
+saved. total time 15.5 min
+epoch 3 / 15  learning rate 0.05
+  epoch 3  batch 100/704  batch loss 1.1203  batch acc 0.562  61s used, ~369s left in this epoch
+  epoch 3  batch 200/704  batch loss 1.0458  batch acc 0.609  120s used, ~303s left in this epoch
+  epoch 3  batch 300/704  batch loss 0.8412  batch acc 0.672  181s used, ~244s left in this epoch
+  epoch 3  batch 400/704  batch loss 1.0196  batch acc 0.625  242s used, ~184s left in this epoch
+  epoch 3  batch 500/704  batch loss 1.0617  batch acc 0.625  300s used, ~122s left in this epoch
+  epoch 3  batch 600/704  batch loss 1.1326  batch acc 0.703  360s used, ~62s left in this epoch
+  epoch 3  batch 700/704  batch loss 0.9527  batch acc 0.578  421s used, ~2s left in this epoch
+  epoch 3  batch 704/704  batch loss 1.3906  batch acc 0.500  422s used, ~0s left in this epoch
+{'epoch': 3, 'train_loss': 1.883347338482457, 'train_accuracy': 0.4156, 'val_loss': 2.015396886572905, 'val_acc': 0.3892}
+saved. total time 23.1 min
+epoch 4 / 15  learning rate 0.05
+  epoch 4  batch 100/704  batch loss 0.8758  batch acc 0.672  61s used, ~369s left in this epoch
+  epoch 4  batch 200/704  batch loss 0.9524  batch acc 0.641  121s used, ~306s left in this epoch
+  epoch 4  batch 300/704  batch loss 0.9855  batch acc 0.656  181s used, ~243s left in this epoch
+  epoch 4  batch 400/704  batch loss 0.9675  batch acc 0.719  241s used, ~183s left in this epoch
+  epoch 4  batch 500/704  batch loss 1.1892  batch acc 0.609  302s used, ~123s left in this epoch
+  epoch 4  batch 600/704  batch loss 0.8559  batch acc 0.641  363s used, ~63s left in this epoch
+  epoch 4  batch 700/704  batch loss 0.9890  batch acc 0.625  423s used, ~2s left in this epoch
+  epoch 4  batch 704/704  batch loss 1.0974  batch acc 0.500  425s used, ~0s left in this epoch
+{'epoch': 4, 'train_loss': 1.4531015829947085, 'train_accuracy': 0.4932, 'val_loss': 1.571977872352783, 'val_acc': 0.4622}
+saved. total time 30.7 min
+epoch 5 / 15  learning rate 0.05
+  epoch 5  batch 100/704  batch loss 0.9101  batch acc 0.703  60s used, ~362s left in this epoch
+  epoch 5  batch 200/704  batch loss 0.8593  batch acc 0.734  120s used, ~302s left in this epoch
+  epoch 5  batch 300/704  batch loss 0.7076  batch acc 0.797  180s used, ~242s left in this epoch
+  epoch 5  batch 400/704  batch loss 0.6868  batch acc 0.750  231s used, ~175s left in this epoch
+  epoch 5  batch 500/704  batch loss 0.7547  batch acc 0.766  279s used, ~114s left in this epoch
+  epoch 5  batch 600/704  batch loss 0.8352  batch acc 0.734  328s used, ~57s left in this epoch
+  epoch 5  batch 700/704  batch loss 0.7352  batch acc 0.734  376s used, ~2s left in this epoch
+  epoch 5  batch 704/704  batch loss 0.2685  batch acc 1.000  378s used, ~0s left in this epoch
+{'epoch': 5, 'train_loss': 0.7778437883511393, 'train_accuracy': 0.7356, 'val_loss': 0.9463161238143699, 'val_acc': 0.6752}
+saved. total time 37.4 min
+epoch 6 / 15  learning rate 0.025
+  epoch 6  batch 100/704  batch loss 0.7346  batch acc 0.750  48s used, ~291s left in this epoch
+  epoch 6  batch 200/704  batch loss 0.7651  batch acc 0.703  97s used, ~245s left in this epoch
+  epoch 6  batch 300/704  batch loss 0.7721  batch acc 0.688  145s used, ~196s left in this epoch
+  epoch 6  batch 400/704  batch loss 0.6554  batch acc 0.812  194s used, ~147s left in this epoch
+  epoch 6  batch 500/704  batch loss 0.6897  batch acc 0.781  243s used, ~99s left in this epoch
+  epoch 6  batch 600/704  batch loss 0.8874  batch acc 0.672  291s used, ~50s left in this epoch
+  epoch 6  batch 700/704  batch loss 0.6216  batch acc 0.750  340s used, ~2s left in this epoch
+  epoch 6  batch 704/704  batch loss 0.6239  batch acc 0.875  341s used, ~0s left in this epoch
+{'epoch': 6, 'train_loss': 0.7004637337486707, 'train_accuracy': 0.7556, 'val_loss': 0.9080382826751082, 'val_acc': 0.6936}
+saved. total time 43.6 min
+epoch 7 / 15  learning rate 0.025
+  epoch 7  batch 100/704  batch loss 0.5868  batch acc 0.781  48s used, ~290s left in this epoch
+  epoch 7  batch 200/704  batch loss 0.7937  batch acc 0.766  96s used, ~243s left in this epoch
+  epoch 7  batch 300/704  batch loss 0.8596  batch acc 0.734  145s used, ~195s left in this epoch
+  epoch 7  batch 400/704  batch loss 0.5859  batch acc 0.750  193s used, ~147s left in this epoch
+  epoch 7  batch 500/704  batch loss 0.5233  batch acc 0.781  242s used, ~99s left in this epoch
+  epoch 7  batch 600/704  batch loss 0.4162  batch acc 0.875  290s used, ~50s left in this epoch
+  epoch 7  batch 700/704  batch loss 0.6606  batch acc 0.781  339s used, ~2s left in this epoch
+  epoch 7  batch 704/704  batch loss 0.4678  batch acc 0.750  340s used, ~0s left in this epoch
+{'epoch': 7, 'train_loss': 0.6942087477740903, 'train_accuracy': 0.7596, 'val_loss': 0.9621812468675672, 'val_acc': 0.685}
+saved. total time 49.7 min
+epoch 8 / 15  learning rate 0.025
+  epoch 8  batch 100/704  batch loss 0.7646  batch acc 0.766  49s used, ~295s left in this epoch
+  epoch 8  batch 200/704  batch loss 0.6164  batch acc 0.781  98s used, ~246s left in this epoch
+  epoch 8  batch 300/704  batch loss 0.4285  batch acc 0.844  146s used, ~196s left in this epoch
+  epoch 8  batch 400/704  batch loss 0.3857  batch acc 0.859  194s used, ~148s left in this epoch
+  epoch 8  batch 500/704  batch loss 0.5372  batch acc 0.812  243s used, ~99s left in this epoch
+  epoch 8  batch 600/704  batch loss 0.3389  batch acc 0.922  293s used, ~51s left in this epoch
+  epoch 8  batch 700/704  batch loss 0.5639  batch acc 0.797  345s used, ~2s left in this epoch
+  epoch 8  batch 704/704  batch loss 0.5394  batch acc 0.875  346s used, ~0s left in this epoch
+{'epoch': 8, 'train_loss': 0.9637527608371486, 'train_accuracy': 0.675, 'val_loss': 1.2799283708502984, 'val_acc': 0.6184}
+saved. total time 55.9 min
+epoch 9 / 15  learning rate 0.025
+  epoch 9  batch 100/704  batch loss 0.4963  batch acc 0.844  51s used, ~310s left in this epoch
+  epoch 9  batch 200/704  batch loss 0.6217  batch acc 0.750  102s used, ~258s left in this epoch
+  epoch 9  batch 300/704  batch loss 0.2977  batch acc 0.859  153s used, ~206s left in this epoch
+  epoch 9  batch 400/704  batch loss 0.5582  batch acc 0.797  204s used, ~155s left in this epoch
+  epoch 9  batch 500/704  batch loss 0.6485  batch acc 0.781  256s used, ~104s left in this epoch
+  epoch 9  batch 600/704  batch loss 0.5577  batch acc 0.781  307s used, ~53s left in this epoch
+  epoch 9  batch 700/704  batch loss 0.5509  batch acc 0.812  358s used, ~2s left in this epoch
+  epoch 9  batch 704/704  batch loss 0.2838  batch acc 0.875  359s used, ~0s left in this epoch
+{'epoch': 9, 'train_loss': 0.6792620630350931, 'train_accuracy': 0.7534, 'val_loss': 1.0310407996433448, 'val_acc': 0.6704}
+saved. total time 62.4 min
+epoch 10 / 15  learning rate 0.025
+  epoch 10  batch 100/704  batch loss 0.5687  batch acc 0.828  51s used, ~310s left in this epoch
+  epoch 10  batch 200/704  batch loss 0.4505  batch acc 0.828  102s used, ~258s left in this epoch
+  epoch 10  batch 300/704  batch loss 0.4872  batch acc 0.812  153s used, ~206s left in this epoch
+  epoch 10  batch 400/704  batch loss 0.4947  batch acc 0.844  204s used, ~155s left in this epoch
+  epoch 10  batch 500/704  batch loss 0.5155  batch acc 0.797  256s used, ~104s left in this epoch
+  epoch 10  batch 600/704  batch loss 0.3741  batch acc 0.922  307s used, ~53s left in this epoch
+  epoch 10  batch 700/704  batch loss 0.4394  batch acc 0.859  358s used, ~2s left in this epoch
+  epoch 10  batch 704/704  batch loss 0.1213  batch acc 1.000  360s used, ~0s left in this epoch
+{'epoch': 10, 'train_loss': 0.7038423462294289, 'train_accuracy': 0.752, 'val_loss': 1.0983148487469776, 'val_acc': 0.6648}
+saved. total time 68.8 min
+epoch 11 / 15  learning rate 0.0125
+  epoch 11  batch 100/704  batch loss 0.5343  batch acc 0.812  51s used, ~311s left in this epoch
+  epoch 11  batch 200/704  batch loss 0.4352  batch acc 0.875  102s used, ~257s left in this epoch
+  epoch 11  batch 300/704  batch loss 0.3418  batch acc 0.859  153s used, ~206s left in this epoch
+  epoch 11  batch 400/704  batch loss 0.4561  batch acc 0.875  204s used, ~155s left in this epoch
+  epoch 11  batch 500/704  batch loss 0.2131  batch acc 0.922  256s used, ~104s left in this epoch
+  epoch 11  batch 600/704  batch loss 0.4230  batch acc 0.859  306s used, ~53s left in this epoch
+  epoch 11  batch 700/704  batch loss 0.3193  batch acc 0.906  357s used, ~2s left in this epoch
+  epoch 11  batch 704/704  batch loss 0.8610  batch acc 0.625  359s used, ~0s left in this epoch
+{'epoch': 11, 'train_loss': 0.4340363479448914, 'train_accuracy': 0.8458, 'val_loss': 0.9138058591087996, 'val_acc': 0.7118}
+saved. total time 75.3 min
+epoch 12 / 15  learning rate 0.0125
+  epoch 12  batch 100/704  batch loss 0.2363  batch acc 0.938  51s used, ~308s left in this epoch
+  epoch 12  batch 200/704  batch loss 0.2566  batch acc 0.922  102s used, ~257s left in this epoch
+  epoch 12  batch 300/704  batch loss 0.5416  batch acc 0.875  152s used, ~205s left in this epoch
+  epoch 12  batch 400/704  batch loss 0.5768  batch acc 0.734  203s used, ~155s left in this epoch
+  epoch 12  batch 500/704  batch loss 0.4003  batch acc 0.844  255s used, ~104s left in this epoch
+  epoch 12  batch 600/704  batch loss 0.2069  batch acc 0.953  306s used, ~53s left in this epoch
+  epoch 12  batch 700/704  batch loss 0.4597  batch acc 0.859  358s used, ~2s left in this epoch
+  epoch 12  batch 704/704  batch loss 0.3138  batch acc 0.875  359s used, ~0s left in this epoch
+{'epoch': 12, 'train_loss': 0.3497539009267919, 'train_accuracy': 0.8804, 'val_loss': 0.8976856404619724, 'val_acc': 0.7282}
+saved. total time 81.7 min
+epoch 13 / 15  learning rate 0.0125
+  epoch 13  batch 100/704  batch loss 0.3163  batch acc 0.906  51s used, ~307s left in this epoch
+  epoch 13  batch 200/704  batch loss 0.2459  batch acc 0.922  102s used, ~256s left in this epoch
+  epoch 13  batch 300/704  batch loss 0.2121  batch acc 0.953  153s used, ~206s left in this epoch
+  epoch 13  batch 400/704  batch loss 0.3434  batch acc 0.891  203s used, ~155s left in this epoch
+  epoch 13  batch 500/704  batch loss 0.3480  batch acc 0.922  255s used, ~104s left in this epoch
+  epoch 13  batch 600/704  batch loss 0.2445  batch acc 0.875  305s used, ~53s left in this epoch
+  epoch 13  batch 700/704  batch loss 0.3357  batch acc 0.891  356s used, ~2s left in this epoch
+  epoch 13  batch 704/704  batch loss 0.2489  batch acc 1.000  357s used, ~0s left in this epoch
+{'epoch': 13, 'train_loss': 0.3053651689438466, 'train_accuracy': 0.8948, 'val_loss': 0.8889032531619301, 'val_acc': 0.7354}
+saved. total time 88.1 min
+epoch 14 / 15  learning rate 0.0125
+  epoch 14  batch 100/704  batch loss 0.2592  batch acc 0.922  51s used, ~308s left in this epoch
+  epoch 14  batch 200/704  batch loss 0.2167  batch acc 0.906  102s used, ~256s left in this epoch
+  epoch 14  batch 300/704  batch loss 0.1149  batch acc 0.984  153s used, ~205s left in this epoch
+  epoch 14  batch 400/704  batch loss 0.1208  batch acc 0.969  204s used, ~155s left in this epoch
+  epoch 14  batch 500/704  batch loss 0.2958  batch acc 0.938  255s used, ~104s left in this epoch
+  epoch 14  batch 600/704  batch loss 0.2046  batch acc 0.953  306s used, ~53s left in this epoch
+  epoch 14  batch 700/704  batch loss 0.3245  batch acc 0.875  357s used, ~2s left in this epoch
+  epoch 14  batch 704/704  batch loss 0.5278  batch acc 0.875  358s used, ~0s left in this epoch
+{'epoch': 14, 'train_loss': 0.29328273113735587, 'train_accuracy': 0.8982, 'val_loss': 0.9324710433270704, 'val_acc': 0.7284}
+saved. total time 94.5 min
+epoch 15 / 15  learning rate 0.0125
+  epoch 15  batch 100/704  batch loss 0.2059  batch acc 0.938  51s used, ~308s left in this epoch
+  epoch 15  batch 200/704  batch loss 0.1580  batch acc 0.938  102s used, ~257s left in this epoch
+  epoch 15  batch 300/704  batch loss 0.2996  batch acc 0.922  153s used, ~206s left in this epoch
+  epoch 15  batch 400/704  batch loss 0.2546  batch acc 0.938  204s used, ~155s left in this epoch
+  epoch 15  batch 500/704  batch loss 0.3163  batch acc 0.891  255s used, ~104s left in this epoch
+  epoch 15  batch 600/704  batch loss 0.2509  batch acc 0.922  306s used, ~53s left in this epoch
+  epoch 15  batch 700/704  batch loss 0.3371  batch acc 0.875  357s used, ~2s left in this epoch
+  epoch 15  batch 704/704  batch loss 0.0282  batch acc 1.000  358s used, ~0s left in this epoch
+{'epoch': 15, 'train_loss': 0.22458146602201515, 'train_accuracy': 0.933, 'val_loss': 0.9184646398778635, 'val_acc': 0.7334}
+saved. total time 101.0 min
+done. test (10000 images) loss: 0.9647  acc: 0.7255
