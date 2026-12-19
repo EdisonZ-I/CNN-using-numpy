@@ -9,13 +9,8 @@ here = Path(__file__).parent / "demo parameter" / "mlp"
 
 
 def to_mnist_array(drawing):
-    """
-    280x280 pillow image (white on black) -> (28, 28) uint8 array, same format as the dataset.
-    does what MNIST did to its digits: crop to the stroke -> scale longest side to 20 (keep ratio)
-    -> put in a 28x28 box -> shift so the "center of weight" sits in the middle.
-    returns None if the pad is empty.
-    """
-    # (left, top, right, bottom) around the stroke, None if all black. ignore very faint pixels (< 30) so smudges don't stretch the box
+    """Center the digit in a 28 by 28 image. Return None for an empty pad."""
+    # Ignore faint marks when cropping.
     box = drawing.point(lambda v: 255 if v >= 30 else 0).getbbox()
     if box is None: return None
 
@@ -29,7 +24,7 @@ def to_mnist_array(drawing):
     small.paste(digit, ((28 - new_w) // 2, (28 - new_h) // 2))
     pixels = np.array(small)
 
-    # center of mass -> pixel (14, 14), that's where MNIST puts it (checked: train set average is 14.0, 14.0). pixels[y, x], so rows = y
+    # Move the center of mass to (14, 14).
     ys, xs = np.indices(pixels.shape)
     total = pixels.sum()
     shift_y = round(14 - (ys * pixels).sum() / total)
@@ -89,7 +84,6 @@ class draw_pad():
         self.canvas.mainloop()
 
     def load_model(self):
-        # load the trained net + the mean/std it was trained with. a subclass can load a different net here
         self.net = mlp.NetWork()
         self.net.parameter_load(here / "weights_1.npz", here / "bias_1.npz", here / "config.json")
         norm_path = here / "normalization.npz"
@@ -152,7 +146,7 @@ class draw_pad():
 
         self.result_label.configure(text = self.guess_text(pixels))
 
-        # preview: NEAREST keeps the pixel blocks visible. keep a reference or tkinter drops the image
+        # Keep a reference so Tkinter keeps the preview.
         preview = Image.fromarray(pixels).resize((112, 112), resample=Image.Resampling.NEAREST)
         self.preview_photo = ImageTk.PhotoImage(image = preview, master = self.root)
         self.preview_label.configure(image = self.preview_photo)

@@ -69,17 +69,7 @@ def load_mnist_gz(train_x_path, train_y_path, test_x_path, test_y_path):
 
 
 def prepare_mnist_arrays(raw_data, val_ratio, seed):
-    """
-    check shapes -> flatten to (N, 784) and scale to 0~1 -> shuffle -> split off val set
-    -> normalize everything with train's mean/std.
-
-    input:
-    raw_data: dic {"train_images": train_images, "train_labels": train_labels, "test_images": test_images, "test_labels": test_labels}
-    val_ratio: flt between 0 to 1
-    seed: should remain unchanged for all train on one network
-
-    returns a dict (see `prepared` below), or None if any check fails
-    """
+    """Flatten each image to 784 pixels. Use the training mean and std for all three sets."""
 
     train_images, train_labels, test_images, test_labels = raw_data["train_images"], raw_data["train_labels"], raw_data["test_images"], raw_data["test_labels"]
     Fail = False     #check format
@@ -217,10 +207,7 @@ class NetWork:
         self.record_epochs = 0     # total epochs trained so far (kept across save/load)
 
     def network_init(self, hidden_size_list = [256, ]):
-        """
-        initialize a new network with hidden_size_list
-        e.g. [256, 128] -> 784 -> 256 -> 128 -> 10
-        """
+        """For example, [256, 128] gives two hidden layers of 256 and 128 units."""
         if len(hidden_size_list) == 0:   # forward/backward always assume at least one hidden layer
             raise ValueError("need at least one hidden layer")
         self.layer_size_list = hidden_size_list + [self.num_classes]
@@ -229,12 +216,7 @@ class NetWork:
         self.hidden_list = [None] *(self.num_layer - 1)
 
     def parameter_init(self, features, seed = 0):
-        """
-        random weights, zero biases.
-        allow two types of features: np.array or int == array.shape[1].
-        features only used for first weight. num_class used for the last weight
-        function only used for first training. If want to inherit parameter, don't use this function.
-        """
+        """Pass in the training array or just its width. This resets the weights and history."""
 
         if isinstance(features, np.ndarray):
             first_axis = features.shape[1]
@@ -264,13 +246,7 @@ class NetWork:
         self.record_epochs = 0
 
     def parameter_load(self, w_path, b_path, config_path):
-        """
-        load parameter from file (replaces network_init + parameter_init)
-        input:
-            weight file path (file in npz)
-            bias file path (file in npz)
-            config file path (file in json)
-        """
+        """Load the weights, biases and layer sizes instead of initializing a new net."""
         # np.savez stores arrays as arr_0, arr_1, ... so read them back in order
         with np.load(w_path, allow_pickle=False) as data:
             self.weights_list = [
@@ -287,7 +263,7 @@ class NetWork:
             data = json.load(file)
             self.layer_size_list, self.record_epochs = data
 
-        # check files match each other, so a mixed-up file fails here instead of in the middle of a forward pass
+        # Check the layer sizes before the first forward pass.
         Fail = False
         if not (len(self.weights_list) == len(self.bias_list) == len(self.layer_size_list)):
             print("layer# do not match, weights-bias-config:", len(self.weights_list), len(self.bias_list), len(self.layer_size_list))
@@ -335,7 +311,7 @@ class NetWork:
         return loss, accuracy, softmax
 
     def predict_softmax(self, features):
-        # forward without real labels (for new images). dummy labels only feed the loss, softmax doesn't depend on them
+        # Dummy labels only affect the loss.
         return self.multilayer_loss_and_accuracy_and_softmax(features, np.zeros(features.shape[0], dtype=int))[2]
 
     def gradient_and_train(self, softmax, features, labels, learning_rate= 0.05, return_feature_gradient = False):
@@ -375,12 +351,7 @@ class NetWork:
         return feature_gradient
 
     def train_epochs(self, epochs : int, features, labels, val_features, val_labels, seed = 0, learning_rate_local = 0.05):
-        """
-        train for `epochs` rounds on the whole train set (full batch, one update per epoch).
-        logs to self.history and prints every 100 epochs + last.
-        record_epochs keeps the epoch numbers going if you train again later.
-        seed is not used anymore (full batch -> shuffling changes nothing), kept so old calls still work.
-        """
+        """One update per epoch using the whole training set. The seed is unused here."""
         if not self.history:
             print(self.record_history(features, labels, val_features, val_labels))
         if epochs <= 0: return
